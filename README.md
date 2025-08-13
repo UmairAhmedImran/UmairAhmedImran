@@ -47,7 +47,6 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=UmairAhmedImran&show_icons=true&theme=radical" alt="Umair's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UmairAhmedImran&layout=compact&theme=radical" alt="Top Languages"/>
 </p>
 
 ---
