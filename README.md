@@ -43,19 +43,6 @@
   <img src="https://img.shields.io/badge/Microservices-333333?style=for-the-badge"/>
 </p>
 
-Experienced with building:
-
-* RESTful APIs
-* Real-time applications
-* WebSocket-based systems
-* Authentication & authorization
-* Background jobs and workers
-* Caching systems
-* Microservices
-* Distributed systems
-* API integrations
-* Database-driven applications
-
 ### 🗄️ Databases & Data
 
 <p>
@@ -87,16 +74,6 @@ Experienced with building:
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
 </p>
-
-Interested in:
-
-* Machine Learning
-* Natural Language Processing
-* AI-powered applications
-* LLM integrations
-* Data processing
-* Predictive modeling
-* Automation
 
 ### 🔧 Tools & Development
 
