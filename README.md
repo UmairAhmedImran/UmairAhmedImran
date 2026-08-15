@@ -110,7 +110,6 @@ Feel free to:
 * 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/umair-ahmed-imran-butt-7ba44726b/)
 * 💻 Explore my [GitHub Projects](https://github.com/UmairAhmedImran)
 * ♟️ Challenge me to a game of [Chess](https://www.chess.com/member/umairaib)
-* 🌐 Visit my [Portfolio](https://umairahmedimran.dev/)
 
 ---
 
