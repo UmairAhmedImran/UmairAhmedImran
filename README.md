@@ -40,17 +40,6 @@
   <img src="https://img.shields.io/badge/SageMaker-527FFF?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 </p>
 
----
-
-### 📊 GitHub Stats
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UmairAhmedImran&show_icons=true&theme=radical" alt="Umair's GitHub stats" />
-</p>
-
----
-
 ### 🤝 Let's Connect!
 
 📬 I'm open to freelance opportunities, collaborations—especially on **AI & automation projects**, or anything that involves solving interesting problems.
