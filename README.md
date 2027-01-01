@@ -17,8 +17,6 @@ I enjoy building software that solves real-world problems. I'm passionate about 
 
 ---
 
----
-
 ## Open Source
 
 I believe software should be accessible, useful, and built collaboratively.
