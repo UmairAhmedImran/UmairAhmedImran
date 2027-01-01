@@ -31,7 +31,7 @@ Check out my repositories and feel free to contribute, share feedback, or collab
 
 I'm always interested in open-source collaborations, interesting ideas, and opportunities to build meaningful software.
 
--  **GitHub:** [UmairAhmedImran](https://github.com/UmairAhmedImran)
+-  **Website:** [UmairAhmedImran](https://umairahmedimran.dev)
 -  **LinkedIn:** [Connect with me](https://www.linkedin.com/in/umair-ahmed-imran-butt-7ba44726b/)
 -  **Chess:** [Challenge me](https://www.chess.com/member/umairaib)
 
