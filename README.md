@@ -4,7 +4,6 @@
 
 I enjoy building software that solves real-world problems. I'm passionate about open-source development, creating useful tools, and turning ideas into practical software products.
 
----
 
 ## What I'm Passionate About
 
@@ -15,7 +14,6 @@ I enjoy building software that solves real-world problems. I'm passionate about 
 -  Exploring new technologies and experimenting with different ideas.
 -  Collaborating with developers and open-source communities.
 
----
 
 ## Open Source
 
@@ -25,7 +23,6 @@ I enjoy exploring open-source projects, sharing my own work, improving existing 
 
 Check out my repositories and feel free to contribute, share feedback, or collaborate!
 
----
 
 ## Let's Connect!
 
